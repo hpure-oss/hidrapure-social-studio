@@ -2,7 +2,9 @@
 
 # Hidra Social Studio
 
-**V1 · v1.0.0** · Módulo interno de produção de stories, carrosséis e estáticos da Hidra Pure, do print de referência à peça editável no Canva.
+**Onboarding · edição 1.2**
+
+Módulo interno de produção de stories, carrosséis e estáticos da Hidra Pure, do print de referência à peça editável no Canva.
 
 A equipe dá a direção e aprova as prévias. O Codex cataloga a referência, consulta o acervo e a identidade da Hidra Pure, propõe a arte com ImageGen e monta a versão editável após a aprovação. Cada entrega aprovada tem seu link do Canva, as exportações e os assets usados.
 
@@ -62,10 +64,10 @@ O repositório privado é a base versionada das diretrizes, da identidade e do c
 
 Valide uma referência por formato. Verifique se o arquivo entrou no acervo, se a prévia respeita a proporção do pedido e se no Canva é possível editar um texto, reposicionar o produto e exportar as imagens. Para o carrossel, confira a sequência no Canva e na pasta final.
 
-A V1 tem a estrutura local, o catálogo e a documentação conferidos. A validação de ponta a ponta depende do acesso à conta Canva da equipe.
+A instalação pelo Codex foi validada em uma pasta vazia. A validação de ponta a ponta depende do acesso à conta Canva da equipe.
 
 ## Versões
 
-A versão atual é **v1.0.0**. Consulte o [histórico de mudanças](CHANGELOG.md) e o [guia de contribuição](CONTRIBUINDO.md) para atualizar a taxonomia, as diretrizes ou o acervo.
+O manual em uso está na **edição 1.2**. Acompanhe o [histórico de mudanças](CHANGELOG.md) e as [releases do módulo](https://github.com/hpure-oss/hidrapure-social-studio/releases). Use o [guia de contribuição](CONTRIBUINDO.md) para atualizar a taxonomia, as diretrizes ou o acervo.
 
 [Diretrizes de projeto no Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md) · [Canva no Codex](https://www.canva.com/newsroom/news/deep-research-integration-mcp-server/) · [Canva no navegador](https://www.canva.com/help/technical-requirements/)

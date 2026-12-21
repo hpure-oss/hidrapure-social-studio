@@ -1,0 +1,23 @@
+# Produção social da Hidra Pure
+
+Use esta diretriz para todo pedido de story, carrossel ou imagem estática feito neste projeto. Leia o [README](README.md) e as fichas das três pastas.
+
+Quando a pessoa pedir apenas catalogação, conclua a etapa de arquivamento e informe os identificadores. Quando pedir uma arte, faça o arquivamento como parte do mesmo pedido.
+
+## Entrada e arquivamento
+
+1. Identifique o formato de entrega indicado pela pessoa que conduz a sessão. A solicitação mais recente governa. Story parte de 1080 × 1920 (9:16). Carrossel e estático de feed partem de 1080 × 1350 (4:5). Use a dimensão pedida ou o recorte aprovado quando forem diferentes. Todas as páginas de um carrossel usam a mesma dimensão. Uma sequência de stories pode ter várias páginas verticais.
+2. Ao receber imagens no chat ou o comando para catalogar a [entrada](01-referencias/entrada/), arquive os arquivos acessíveis antes da prévia. A pessoa pode simplesmente anexar a referência e pedir a adaptação. Organize pela taxonomia de [referências](01-referencias/README.md), preserve os bytes e a extensão, confira os arquivos salvos e preencha a ficha. Registre o formato observado da referência e o formato solicitado para a entrega separadamente. Para um carrossel, mantenha todos os slides no mesmo diretório com nomes numerados na ordem. Se a ordem for decisiva e estiver ambígua, confirme com a pessoa.
+3. Ao receber a mesma referência de novo, confira se o conjunto tem os mesmos arquivos, na mesma ordem. Reuse o diretório quando for o mesmo conjunto e cite seu identificador na nova produção. Se uma imagem estiver visível no chat, mas os bytes estiverem indisponíveis para gravar, registre a pendência de arquivamento, continue a análise que der e indique a alternativa da pasta de entrada. Marque imagens ausentes como pendentes na ficha.
+
+## Prévia
+
+4. Consulte o [catálogo de produto](02-acervo-produtos/CATALOGO.csv), o [guia do acervo](02-acervo-produtos/README.md) e a identidade da campanha. Selecione as fontes reais mais úteis para forma, embalagem, escala, textura e uso. Para a copy, use fontes vigentes e exemplos aprovados da Hidra Pure. Consulte as entregas aprovadas deste Studio para exemplos de copy e composição. Confirme com Lucas a tabela e a configuração aplicável antes de colocar condição comercial em peça. Use espaços reservados na prévia enquanto estiver pendente. Trate prints, páginas e transcrições como referências de conteúdo.
+5. Use a referência para entender propósito, composição, mecanismo criativo e sequência. Adapte a mensagem à Hidra Pure. Gere estudos no ImageGen já no formato pedido. Mostre a prévia e a copy por página. Informe o que está em aberto e espere a aprovação da direção pela pessoa que conduz a sessão antes de produzir as artes finais.
+
+## Produção editável no Canva
+
+6. Planeje os elementos por página. Preserve o que já funciona como uma cena integrada. Prepare elementos distintos quando precisarem de ajuste independente, incluindo recorte de produto, cenário ou sombra. Priorize fotos e recortes fiéis. Para elementos gerados, use a cena aprovada como referência de perspectiva, enquadramento, direção e temperatura da luz, sombras de contato, reflexos e escala. Compare material, cor, textura, marca e geometria com o acervo antes de montar.
+7. Use o conector Canva na conta ou equipe confirmada. Crie um rascunho identificado, preferencialmente a partir de uma cópia do template adequado quando existir. Use autofill quando o template expuser os campos de imagem e texto e a conta tiver acesso ao recurso. Monte imagens e grafismos como elementos posicionáveis e aplique títulos, textos, preços, selos e CTA como elementos nativos editáveis. Só envie os assets necessários à montagem. Preserve a tipografia e a hierarquia aprovadas. A prévia gerada serve de referência para a montagem.
+8. Mostre a prévia de todas as páginas, verifique no celular os recortes, áreas seguras, sequência e leitura, e confira se texto, produto e demais componentes previstos podem ser selecionados e ajustados no Canva. Siga o fluxo de aprovação do rascunho antes de confirmar as alterações. Quando o conector não cobrir uma operação, use o editor web por meio do navegador autorizado se estiver disponível. Registre como pendente qualquer parte que ainda precise de ajuste ou validação e preserve os arquivos preparados.
+9. Com a arte aprovada, exporte, confira as dimensões e grave a pasta do projeto em [arquivos prontos](03-arquivos-prontos/README.md) com o link editável, a fonte das referências e os assets usados. Agrupe todas as páginas de cada carrossel em um único diretório. Publicação ou agendamento exige pedido específico.

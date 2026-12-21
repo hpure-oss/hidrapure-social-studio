@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+/01-referencias/entrada/*
+!/01-referencias/entrada/README.md
+/01-referencias/REF-*/
+/03-arquivos-prontos/.em-producao/
+/03-arquivos-prontos/STORY-*/
+/03-arquivos-prontos/CARROSSEL-*/
+/03-arquivos-prontos/ESTATICO-*/

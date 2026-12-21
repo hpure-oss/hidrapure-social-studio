@@ -2,10 +2,12 @@
 
 ## Em desenvolvimento
 
+## v1.2.0
+
 - Manual de onboarding 1.2 com tutorial ilustrado para instalar o Studio com o Codex, GitHub Desktop ou ZIP. O README inclui a mensagem de instalação pronta para copiar. A edição atual do onboarding está identificada no início do README.
 - Banner do Studio com Instagram, Canva, Codex e Photoshop integrados ao cenário 3D.
 - Manual de onboarding 1.1 em PDF e HTML, com link no início do README e recursos locais para futuras edições.
-- Link da apresentação editável no Canva junto ao manual de onboarding no README.
+- Apresentação editável no Canva com slide de instalação, demonstração do fluxo e link para o PDF 1.2 no último slide. O README reúne a apresentação e o manual.
 
 ## v1.0.0
 

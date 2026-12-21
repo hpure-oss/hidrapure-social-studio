@@ -2,7 +2,7 @@
 
 # Hidra Social Studio
 
-**Onboarding · edição 1.2**
+**v1.2.0 · Onboarding edição 1.2**
 
 Módulo interno de produção de stories, carrosséis e estáticos da Hidra Pure, do print de referência à peça editável no Canva.
 
@@ -68,6 +68,6 @@ A instalação pelo Codex foi validada em uma pasta vazia. A validação de pont
 
 ## Versões
 
-O manual em uso está na **edição 1.2**. Acompanhe o [histórico de mudanças](CHANGELOG.md) e as [releases do módulo](https://github.com/hpure-oss/hidrapure-social-studio/releases). Use o [guia de contribuição](CONTRIBUINDO.md) para atualizar a taxonomia, as diretrizes ou o acervo.
+A [release v1.2.0](https://github.com/hpure-oss/hidrapure-social-studio/releases/tag/v1.2.0) reúne o manual de onboarding **edição 1.2** em PDF e HTML. Consulte o [histórico de mudanças](CHANGELOG.md) e o [guia de contribuição](CONTRIBUINDO.md) para atualizar a taxonomia, as diretrizes ou o acervo.
 
 [Diretrizes de projeto no Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md) · [Canva no Codex](https://www.canva.com/newsroom/news/deep-research-integration-mcp-server/) · [Canva no navegador](https://www.canva.com/help/technical-requirements/)

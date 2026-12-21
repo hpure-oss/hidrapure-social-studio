@@ -16,7 +16,15 @@ A equipe dá a direção e aprova as prévias. O Codex cataloga a referência, c
 
 ## Comece aqui
 
-1. No primeiro acesso, siga o [tutorial de instalação](Manual%20Hidra%20Social%20Studio%20v1.2.pdf#page=2) para baixar o Studio do GitHub com o Codex. Inicie a produção em um chat do projeto local. A [diretriz do projeto](AGENTS.md) acompanha a sessão.
+1. **Instale o Studio.** Crie uma pasta vazia chamada **Hidra Social Studio** e abra essa pasta como projeto local no Codex. Inicie um chat no projeto, copie a mensagem abaixo e cole no chat.
+
+   ```text
+   Clone o repositório GitHub hpure-oss/hidrapure-social-studio nesta pasta vazia.
+   Se precisar de login no GitHub, me oriente a entrar pelo navegador.
+   Confirme que o AGENTS.md e as três pastas do Studio estão na raiz.
+   ```
+
+   Depois que o Codex confirmar a instalação, inicie um novo chat no mesmo projeto para produzir. A [diretriz do projeto](AGENTS.md) acompanha a sessão. Veja o [tutorial ilustrado na página 2 do manual](Manual%20Hidra%20Social%20Studio%20v1.2.pdf#page=2).
 2. Conecte o Canva à conta ou equipe Hidra Pure que receberá os designs. Confira seu acesso de edição nessa equipe. A revisão e a exportação podem ser feitas no Canva pelo navegador.
 3. Anexe a referência e diga o formato que quer. Se houver vários slides de uma referência, anexe na ordem ou informe a sequência.
 

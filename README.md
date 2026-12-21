@@ -10,7 +10,9 @@ A equipe dá a direção e aprova as prévias. O Codex cataloga a referência, c
 
 **Edição 1.1** · Guia ilustrado com exemplos de stories, carrosséis e posts estáticos, da referência à montagem no Canva.
 
-[PDF para a equipe](Manual%20Hidra%20Social%20Studio%20v1.1.pdf) · [HTML-fonte para atualizar o manual](manual-hidra-social-studio-v1.1.html)
+- [Manual 1.1 em PDF](Manual%20Hidra%20Social%20Studio%20v1.1.pdf)
+- [Apresentação editável no Canva](https://www.canva.com/design/DAHeXbIz9XU/X21MJN2kI9VBkWkjwtR0zA/edit)
+- [HTML-fonte do manual](manual-hidra-social-studio-v1.1.html)
 
 ## Comece aqui
 

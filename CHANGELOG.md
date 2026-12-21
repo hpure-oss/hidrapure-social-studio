@@ -4,6 +4,7 @@
 
 - Banner do Studio com Instagram, Canva, Codex e Photoshop integrados ao cenário 3D.
 - Manual de onboarding 1.1 em PDF e HTML, com link no início do README e recursos locais para futuras edições.
+- Link da apresentação editável no Canva junto ao manual de onboarding no README.
 
 ## v1.0.0
 

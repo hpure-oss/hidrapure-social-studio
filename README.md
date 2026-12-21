@@ -1,4 +1,4 @@
-![Hidra Social Studio. Cápsula Pure, disco Plus e jarra Filter em três pranchetas sociais.](02-acervo-produtos/marca/studio/banner-hidra-social-studio.jpg)
+![Hidra Social Studio. Pranchetas com produtos da Hidra Pure cercadas pelos ícones do Instagram, Canva, Codex e Photoshop.](02-acervo-produtos/marca/studio/banner-hidra-social-studio.jpg)
 
 # Hidra Social Studio
 

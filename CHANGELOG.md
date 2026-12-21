@@ -2,7 +2,7 @@
 
 ## Em desenvolvimento
 
-Adicione aqui as mudanças que ainda não fazem parte de uma versão publicada.
+- Banner do Studio com Instagram, Canva, Codex e Photoshop integrados ao cenário 3D.
 
 ## v1.0.0
 

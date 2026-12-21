@@ -19,3 +19,7 @@ O ImageGen integrado gerou a ilustração e o símbolo em duas chamadas. A compo
 **Brief do banner** · Ilustração editorial horizontal 3:1, com espaço claro livre na metade esquerda. À direita, três pranchetas físicas de proporções diferentes mostram disco Plus, cápsula Pure Aço e jarra Filter. Usar o marinho da marca, neutros quentes, círculos discretos e luz difusa com sombras de contato. Texto reservado para a composição final. Referências de produto `hp-ref-051`, `hp-ref-052` e `hp-ref-050`.
 
 **Brief do símbolo** · Três molduras sobrepostas em traço marinho, legíveis em tamanho pequeno, com três pontos sólidos dentro da moldura da frente. Forma quadrada, sem texto, em fundo transparente. A referência gráfica é o vocabulário de pontos da Hidra Pure.
+
+## Atualização da capa
+
+O ImageGen integrou quatro placas flutuantes ao cenário original, respeitando a perspectiva e a iluminação da composição. A órbita translúcida e as inclinações diferentes sugerem movimento. As referências foram o [glifo do Instagram](https://www.meta.com/brand/resources/instagram/instagram-brand/), o [wordmark do Canva](https://www.canva.com/newsroom/news/new-logo-canva/), o ícone do Codex no app desktop e o [ícone do Photoshop](https://www.adobe.com/content/dam/acom/one-console/icons_rebrand/ps_appicon.svg).

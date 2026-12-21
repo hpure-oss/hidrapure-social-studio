@@ -2,6 +2,8 @@
 
 ## Em desenvolvimento
 
+- Os links do manual 1.2 apontam para os anexos da release v1.2.0. O PDF e o HTML da edição 1.1 saíram da versão atual do repositório.
+
 ## v1.2.0
 
 - Manual de onboarding 1.2 com tutorial ilustrado para instalar o Studio com o Codex, GitHub Desktop ou ZIP. O README inclui a mensagem de instalação pronta para copiar. A edição atual do onboarding está identificada no início do README.

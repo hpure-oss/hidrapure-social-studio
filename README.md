@@ -12,9 +12,9 @@ A equipe dá a direção e aprova as prévias. O Codex cataloga a referência, c
 
 **Edição 1.2** · Guia ilustrado da instalação do Studio à montagem no Canva, com exemplos de stories, carrosséis e posts estáticos.
 
-- [Manual 1.2 em PDF](Manual%20Hidra%20Social%20Studio%20v1.2.pdf)
+- [Manual 1.2 em PDF](https://github.com/hpure-oss/hidrapure-social-studio/releases/download/v1.2.0/Manual.Hidra.Social.Studio.v1.2.pdf)
 - [Apresentação editável no Canva](https://www.canva.com/design/DAHeXbIz9XU/X21MJN2kI9VBkWkjwtR0zA/edit)
-- [HTML-fonte do manual](manual-hidra-social-studio-v1.2.html)
+- [HTML-fonte do manual](https://github.com/hpure-oss/hidrapure-social-studio/releases/download/v1.2.0/manual-hidra-social-studio-v1.2.html)
 
 ## Comece aqui
 
@@ -26,7 +26,7 @@ A equipe dá a direção e aprova as prévias. O Codex cataloga a referência, c
    Confirme que o AGENTS.md e as três pastas do Studio estão na raiz.
    ```
 
-   Depois que o Codex confirmar a instalação, inicie um novo chat no mesmo projeto para produzir. A [diretriz do projeto](AGENTS.md) acompanha a sessão. Veja o [tutorial ilustrado na página 2 do manual](Manual%20Hidra%20Social%20Studio%20v1.2.pdf#page=2).
+   Depois que o Codex confirmar a instalação, inicie um novo chat no mesmo projeto para produzir. A [diretriz do projeto](AGENTS.md) acompanha a sessão. O tutorial ilustrado está na página 2 do [manual em PDF](https://github.com/hpure-oss/hidrapure-social-studio/releases/download/v1.2.0/Manual.Hidra.Social.Studio.v1.2.pdf).
 2. Conecte o Canva à conta ou equipe Hidra Pure que receberá os designs. Confira seu acesso de edição nessa equipe. A revisão e a exportação podem ser feitas no Canva pelo navegador.
 3. Anexe a referência e diga o formato que quer. Se houver vários slides de uma referência, anexe na ordem ou informe a sequência.
 

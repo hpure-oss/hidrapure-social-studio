@@ -8,15 +8,15 @@ A equipe dá a direção e aprova as prévias. O Codex cataloga a referência, c
 
 ## Manual de onboarding
 
-**Edição 1.1** · Guia ilustrado com exemplos de stories, carrosséis e posts estáticos, da referência à montagem no Canva.
+**Edição 1.2** · Guia ilustrado da instalação do Studio à montagem no Canva, com exemplos de stories, carrosséis e posts estáticos.
 
-- [Manual 1.1 em PDF](Manual%20Hidra%20Social%20Studio%20v1.1.pdf)
+- [Manual 1.2 em PDF](Manual%20Hidra%20Social%20Studio%20v1.2.pdf)
 - [Apresentação editável no Canva](https://www.canva.com/design/DAHeXbIz9XU/X21MJN2kI9VBkWkjwtR0zA/edit)
-- [HTML-fonte do manual](manual-hidra-social-studio-v1.1.html)
+- [HTML-fonte do manual](manual-hidra-social-studio-v1.2.html)
 
 ## Comece aqui
 
-1. Abra a pasta **Hidra Social Studio** como projeto local no app desktop com Codex. A [diretriz do projeto](AGENTS.md) acompanha a sessão.
+1. No primeiro acesso, siga o [tutorial de instalação](Manual%20Hidra%20Social%20Studio%20v1.2.pdf#page=2) para baixar o Studio do GitHub com o Codex. Inicie a produção em um chat do projeto local. A [diretriz do projeto](AGENTS.md) acompanha a sessão.
 2. Conecte o Canva à conta ou equipe Hidra Pure que receberá os designs. Confira seu acesso de edição nessa equipe. A revisão e a exportação podem ser feitas no Canva pelo navegador.
 3. Anexe a referência e diga o formato que quer. Se houver vários slides de uma referência, anexe na ordem ou informe a sequência.
 

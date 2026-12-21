@@ -2,6 +2,12 @@
 
 ## Em desenvolvimento
 
+## v1.2.1
+
+- O primeiro acesso começa pelo download público do ZIP, seguido de extração no Windows ou Mac e abertura da pasta como projeto local no Codex.
+- O README, a página 2 do manual e o slide de instalação no Canva incluem o link direto de download. A demonstração do fluxo continua depois da instalação.
+- A edição 1.2.1 substitui o PDF e o HTML 1.2 na branch principal. A edição 1.2 segue registrada na release correspondente.
+
 - Os links do manual 1.2 apontam para os anexos da release v1.2.0. O PDF e o HTML da edição 1.1 saíram da versão atual do repositório.
 
 ## v1.2.0

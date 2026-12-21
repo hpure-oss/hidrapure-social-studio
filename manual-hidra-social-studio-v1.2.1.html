@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hidra Social Studio | Guia de produção v1.2</title>
+<title>Hidra Social Studio | Guia de produção v1.2.1</title>
 <meta name="description" content="Guia de produção do Hidra Social Studio para onboarding de social media.">
 <style>
 @font-face{font-family:Barlow;src:url('02-acervo-produtos/marca/manual/barlow-condensed-extrabold.ttf');font-weight:800;font-display:swap}
@@ -176,24 +176,22 @@ h3{font:800 15.5pt/1.03 Barlow,Lexend,sans-serif;letter-spacing:.015em}
   .story-figure{margin-left:0}
 }
 
-.installation .main{gap:4.5mm}
-.setup-screens,.setup-check{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:5mm;align-items:start}
-.setup-step,.setup-fallback{display:grid;gap:2.1mm}
+.installation .main{gap:4.4mm}
+.setup-step{display:grid;gap:2.4mm}
 .setup-title{display:flex;gap:2.2mm;align-items:center;border-top:1px solid var(--line);padding-top:2.1mm}
 .setup-title b{font:800 15pt/1 Barlow,Lexend,sans-serif;background:var(--lime);padding:1mm 1.35mm}
-.setup-step p,.setup-fallback p{font-size:9.35pt;line-height:1.42}
-.setup-folder .screenbody,.setup-chat .screenbody{gap:2mm}
-.folder-row{display:flex;align-items:center;gap:2.1mm;background:var(--mist);padding:2.7mm;font-size:9pt}
+.setup-step p{font-size:9.35pt;line-height:1.42}
+.setup-download-row,.setup-open{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:5mm;align-items:start}
+.setup-download-row{align-items:center}
+.setup-download-link{justify-self:start;background:var(--lime);padding:2.3mm 3.3mm;font-size:9.3pt;font-weight:800}
+.setup-folder .screenbody{gap:2mm}
+.folder-row{display:flex;align-items:center;gap:2.1mm;background:var(--mist);padding:2.7mm;font-size:8.8pt;overflow-wrap:anywhere}
 .folder-icon{width:5mm;height:3.4mm;background:var(--blue);position:relative;flex:none;border-radius:.5mm}
 .folder-icon::before{content:"";position:absolute;top:-.85mm;left:0;width:2.6mm;height:1.25mm;border-radius:.4mm .4mm 0 0;background:inherit}
 .folder-action{justify-self:end;background:var(--blue);color:white;padding:1.3mm 2.6mm;font-size:8pt;font-weight:800}
-.setup-caption{font-weight:800}
-.setup-chat .bubble{display:grid;gap:1.2mm;border-left:2px solid var(--blue)}
-.setup-chat .bubble a{white-space:nowrap}
-.setup-files{background:var(--ink);color:var(--white);padding:2.6mm 3.2mm;display:grid;grid-template-columns:1fr 1fr;gap:1.4mm 2.1mm}
-.setup-files code{font-size:8.15pt}
-.setup-fallback strong{font-size:9pt}
-@media screen and (max-width:580px){.setup-screens,.setup-check,.setup-fallback .cols2{grid-template-columns:1fr}}
+.setup-files{background:var(--ink);color:var(--white);padding:2.4mm 2.8mm;display:grid;grid-template-columns:1fr 1fr;gap:1.4mm 2.1mm}
+.setup-files code{font-size:7.7pt}
+@media screen and (max-width:580px){.setup-download-row,.setup-open{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -202,62 +200,53 @@ h3{font:800 15.5pt/1.03 Barlow,Lexend,sans-serif;letter-spacing:.015em}
   <img src="02-acervo-produtos/marca/manual/capa-editorial-v1.1.jpg" alt="Capa Hidra Social Studio. Título tipográfico em branco e amarelo sobre marinho, com um close em preto e branco da cápsula Pure Aço na mão.">
 </section>
 <section class="page installation" id="instalacao">
-  <div class="running"><span>Hidra Social Studio</span><span>Guia de produção v1.2</span></div>
+  <div class="running"><span>Hidra Social Studio</span><span>Guia de produção v1.2.1</span></div>
   <header class="intro">
     <div class="kicker"><mark>Primeiro acesso</mark></div>
-    <h2>Instale a pasta com o Codex</h2>
-    <p class="lead">Faça uma cópia do Studio no seu computador para o Codex acessar o acervo, seguir as diretrizes e salvar as entregas.</p>
+    <h2>Baixe e abra o Studio no Codex</h2>
+    <p class="lead">O download funciona sem login no GitHub. Depois de extrair a pasta, o Codex pode acessar o acervo, ler as diretrizes e salvar as entregas.</p>
   </header>
   <div class="main">
-    <div class="note"><h3>Antes de começar</h3><p>Abra o app desktop do ChatGPT no modo <strong>Codex</strong>. Entre no GitHub com a conta que recebeu o convite e confira se consegue abrir o <a href="https://github.com/hpure-oss/hidrapure-social-studio">repositório privado do Studio</a>.</p></div>
-    <div class="setup-screens">
-      <div class="setup-step">
-        <div class="setup-title"><b>01</b><h3>Abra uma pasta vazia</h3></div>
-        <p>Crie uma pasta vazia em Documentos, por exemplo <strong>Hidra Social Studio</strong>. No Codex, adicione a pasta como projeto local e abra um novo chat nele.</p>
-        <figure class="screen setup-folder" aria-label="Simulação do seletor de pasta">
-          <div class="screenbar"><strong>Selecionar pasta</strong><span class="sim">Simulação</span></div>
+    <div class="setup-step setup-download">
+      <div class="setup-title"><b>01</b><h3>Baixe a pasta do Studio</h3></div>
+      <div class="setup-download-row">
+        <p>Clique para baixar <code>hidrapure-social-studio-main.zip</code>. Você encontra o arquivo na pasta de downloads do navegador.</p>
+        <a class="setup-download-link" href="https://codeload.github.com/hpure-oss/hidrapure-social-studio/zip/refs/heads/main">Baixar a pasta do Studio</a>
+      </div>
+    </div>
+    <div class="setup-step">
+      <div class="setup-title"><b>02</b><h3>Extraia os arquivos</h3></div>
+      <div class="cols2">
+        <div class="ruled block"><strong>Windows</strong><p>Clique com o botão direito no arquivo ZIP e escolha <strong>Extrair Tudo</strong>. Escolha onde salvar a pasta e confirme.</p></div>
+        <div class="ruled block"><strong>Mac</strong><p>No Finder, dê dois cliques no ZIP. A pasta extraída aparece no mesmo local. Você pode movê-la para Documentos.</p></div>
+      </div>
+    </div>
+    <div class="setup-step">
+      <div class="setup-title"><b>03</b><h3>Abra a pasta extraída no Codex</h3></div>
+      <div class="setup-open">
+        <div class="stack tight">
+          <p>No app desktop do ChatGPT, entre no modo <strong>Codex</strong> e adicione um projeto local. Selecione a pasta que contém o <code>AGENTS.md</code> e as três pastas do Studio.</p>
+          <p>Você pode manter o nome <code>hidrapure-social-studio-main</code> ou renomeá-la para <strong>Hidra Social Studio</strong>.</p>
+        </div>
+        <figure class="screen setup-folder" aria-label="Simulação do seletor de pasta do Codex">
+          <div class="screenbar"><img class="applogo" src="02-acervo-produtos/marca/manual/codex.png" alt=""><strong>Codex / Projeto local</strong><span class="sim">Simulação</span></div>
           <div class="screenbody">
-            <small>Documentos</small>
-            <div class="folder-row"><span class="folder-icon" aria-hidden="true"></span><strong>Hidra Social Studio</strong></div>
+            <div class="folder-row"><span class="folder-icon" aria-hidden="true"></span><strong>hidrapure-social-studio-main</strong></div>
+            <div class="setup-files" aria-label="Arquivos esperados na raiz">
+              <code>AGENTS.md</code><code>01-referencias/</code><code>02-acervo-produtos/</code><code>03-arquivos-prontos/</code>
+            </div>
             <span class="folder-action">Abrir pasta</span>
           </div>
         </figure>
       </div>
-      <div class="setup-step">
-        <div class="setup-title"><b>02</b><h3>Peça a instalação no chat</h3></div>
-        <p>Cole a mensagem abaixo. Se o Codex precisar autenticar o Git, siga o login do GitHub no navegador.</p>
-        <figure class="screen setup-chat" aria-label="Simulação de um chat local no Codex">
-          <div class="screenbar"><img class="applogo" src="02-acervo-produtos/marca/manual/codex.png" alt=""><strong>Codex</strong><span class="sim">Simulação</span></div>
-          <div class="screenbody">
-            <small class="setup-caption">Hidra Social Studio / Novo chat</small>
-            <blockquote class="bubble"><strong>Mensagem para copiar</strong><p>Clone o repositório GitHub <a href="https://github.com/hpure-oss/hidrapure-social-studio">hpure-oss/hidrapure-social-studio</a> nesta pasta vazia. Se precisar de login no GitHub, me oriente a entrar pelo navegador. Confirme que o <code>AGENTS.md</code> e as três pastas do Studio estão na raiz.</p></blockquote>
-          </div>
-        </figure>
-      </div>
     </div>
-    <div class="setup-check">
-      <div class="setup-step">
-        <div class="setup-title"><b>03</b><h3>Confira e comece a usar</h3></div>
-        <p>Confirme esses itens na raiz da pasta. Abra um novo chat no mesmo projeto para seguir com o <a href="#inicio">primeiro pedido</a>.</p>
-      </div>
-      <div class="setup-files" aria-label="Arquivos esperados na raiz">
-        <code>AGENTS.md</code><code>01-referencias/</code><code>02-acervo-produtos/</code><code>03-arquivos-prontos/</code>
-      </div>
-    </div>
-    <div class="setup-fallback">
-      <h3>Outras formas de baixar a pasta</h3>
-      <p>Se o Git ainda não estiver disponível no seu computador, peça ajuda ao Codex para instalá-lo ou baixe o ZIP.</p>
-      <div class="cols2">
-        <div class="ruled block"><strong>GitHub Desktop</strong><p>Entre na conta autorizada. Use <strong>File → Clone repository</strong>, selecione o Studio e abra a pasta clonada no Codex.</p></div>
-        <div class="ruled block"><strong>ZIP pelo navegador</strong><p>No repositório, escolha <strong>Code → Download ZIP</strong>. Extraia e abra a pasta que contém <code>AGENTS.md</code>. Para atualizar, extraia um novo ZIP em outra pasta.</p></div>
-      </div>
-    </div>
-    <p class="caption"><a href="https://learn.chatgpt.com/docs/projects">Projetos locais no Codex</a> · <a href="https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-and-forking-repositories-from-github-desktop">Clonagem no GitHub Desktop</a> · <a href="https://docs.github.com/en/repositories/working-with-files/using-files/downloading-files-from-github">Download pelo GitHub</a></p>
+    <div class="note"><h3>Faça o primeiro pedido</h3><p>Inicie um chat dentro do projeto que você acabou de abrir. Siga para a <a href="#inicio">primeira sessão</a> e anexe seu print.</p></div>
+    <p class="caption"><a href="https://learn.chatgpt.com/docs/projects">Projetos locais no Codex</a></p>
   </div>
   <footer class="folio"><span>Instalação do Studio</span><b>02</b></footer>
 </section>
 <section class="page" id="inicio">
-  <div class="running"><span>Hidra Social Studio</span><span>Guia de produção v1.2</span></div>
+  <div class="running"><span>Hidra Social Studio</span><span>Guia de produção v1.2.1</span></div>
   <header class="intro"><div class="kicker"><mark>Primeira sessão</mark></div><h2>Faça o primeiro pedido</h2><p class="lead">Com o Studio instalado, envie uma referência e escolha o formato. O Codex usa o acervo da Hidra Pure para preparar a direção visual.</p></header>
   <div class="main">
     <div class="cols2">
@@ -546,8 +535,8 @@ h3{font:800 15.5pt/1.03 Barlow,Lexend,sans-serif;letter-spacing:.015em}
       <a href="https://www.canva.com/design/DAHeXbIz9XU/X21MJN2kI9VBkWkjwtR0zA/edit">Apresentação editável</a>
       <a href="https://www.canva.com/help/connect-chatgpt-to-canva/">Conexão do Canva</a>
       <a href="https://www.canva.com/help/finding-and-arranging-layers/">Camadas no Canva</a>
-    </div><small>Os links internos exigem acesso. As telas são simulações. Os estudos do ImageGen são identificados no contexto da demonstração.</small></div>
-    <div class="quote"><b>Hidra Pure / Uso interno</b><p>Guia de produção do Hidra Social Studio. Edição 1.2.</p></div>
+    </div><small>A apresentação no Canva exige acesso. As telas são simulações. Os estudos do ImageGen são identificados no contexto da demonstração.</small></div>
+    <div class="quote"><b>Hidra Pure / Uso interno</b><p>Guia de produção do Hidra Social Studio. Edição 1.2.1.</p></div>
   </div>
   <footer class="folio"><span>Primeiro exercício</span><b>13</b></footer>
 </section>

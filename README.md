@@ -2,7 +2,7 @@
 
 # Hidra Social Studio
 
-**v1.2.0 · Onboarding edição 1.2**
+**v1.2.1 · Onboarding edição 1.2.1**
 
 Módulo interno de produção de stories, carrosséis e estáticos da Hidra Pure, do print de referência à peça editável no Canva.
 
@@ -10,25 +10,22 @@ A equipe dá a direção e aprova as prévias. O Codex cataloga a referência, c
 
 ## Manual de onboarding
 
-**Edição 1.2** · Guia ilustrado da instalação do Studio à montagem no Canva, com exemplos de stories, carrosséis e posts estáticos.
+**Edição 1.2.1** · Guia ilustrado da instalação do Studio à montagem no Canva, com exemplos de stories, carrosséis e posts estáticos.
 
-- [Manual 1.2 em PDF](https://github.com/hpure-oss/hidrapure-social-studio/releases/download/v1.2.0/Manual.Hidra.Social.Studio.v1.2.pdf)
+- [Manual 1.2.1 em PDF](https://github.com/hpure-oss/hidrapure-social-studio/releases/download/v1.2.1/Manual.Hidra.Social.Studio.v1.2.1.pdf)
 - [Apresentação editável no Canva](https://www.canva.com/design/DAHeXbIz9XU/X21MJN2kI9VBkWkjwtR0zA/edit)
-- [HTML-fonte do manual](https://github.com/hpure-oss/hidrapure-social-studio/releases/download/v1.2.0/manual-hidra-social-studio-v1.2.html)
+- [HTML-fonte do manual](https://github.com/hpure-oss/hidrapure-social-studio/releases/download/v1.2.1/manual-hidra-social-studio-v1.2.1.html)
 
 ## Comece aqui
 
-1. **Instale o Studio.** Crie uma pasta vazia chamada **Hidra Social Studio** e abra essa pasta como projeto local no Codex. Inicie um chat no projeto, copie a mensagem abaixo e cole no chat.
+[**Baixar a pasta do Hidra Social Studio**](https://codeload.github.com/hpure-oss/hidrapure-social-studio/zip/refs/heads/main). O download funciona sem login no GitHub.
 
-   ```text
-   Clone o repositório GitHub hpure-oss/hidrapure-social-studio nesta pasta vazia.
-   Se precisar de login no GitHub, me oriente a entrar pelo navegador.
-   Confirme que o AGENTS.md e as três pastas do Studio estão na raiz.
-   ```
+1. **Extraia o ZIP.** No Windows, clique com o botão direito e escolha **Extrair Tudo**. No Mac, dê dois cliques no arquivo ZIP no Finder.
+2. **Abra a pasta no Codex.** No app desktop do ChatGPT, entre no modo Codex e adicione como projeto local a pasta extraída que contém `AGENTS.md`, `01-referencias`, `02-acervo-produtos` e `03-arquivos-prontos`. Inicie um chat dentro desse projeto.
+3. **Conecte o Canva.** Use a conta ou equipe Hidra Pure com acesso de edição. A revisão e a exportação podem ser feitas no navegador.
+4. **Anexe a referência e diga o formato.** Quando houver vários prints, envie na ordem desejada.
 
-   Depois que o Codex confirmar a instalação, inicie um novo chat no mesmo projeto para produzir. A [diretriz do projeto](AGENTS.md) acompanha a sessão. O tutorial ilustrado está na página 2 do [manual em PDF](https://github.com/hpure-oss/hidrapure-social-studio/releases/download/v1.2.0/Manual.Hidra.Social.Studio.v1.2.pdf).
-2. Conecte o Canva à conta ou equipe Hidra Pure que receberá os designs. Confira seu acesso de edição nessa equipe. A revisão e a exportação podem ser feitas no Canva pelo navegador.
-3. Anexe a referência e diga o formato que quer. Se houver vários slides de uma referência, anexe na ordem ou informe a sequência.
+O tutorial ilustrado está na página 2 do [manual em PDF](https://github.com/hpure-oss/hidrapure-social-studio/releases/download/v1.2.1/Manual.Hidra.Social.Studio.v1.2.1.pdf).
 
 > Adapte este print em um story para Hidra Pure. Mantenha o destaque no produto.
 
@@ -58,16 +55,16 @@ Para uma coleção de arquivos, coloque os originais em [entrada](01-referencias
 | [02-acervo-produtos](02-acervo-produtos/README.md) | [Catálogo com 54 itens](02-acervo-produtos/CATALOGO.csv), imagens de produto, fotos das embalagens juntas, originais HEIC vinculados, recortes transparentes e [identidade visual](02-acervo-produtos/marca/README.md). |
 | [03-arquivos-prontos](03-arquivos-prontos/README.md) | Uma pasta por produção aprovada. Os prefixos `STORY`, `CARROSSEL` e `ESTATICO` identificam o formato. |
 
-O repositório privado é a base versionada das diretrizes, da identidade e do catálogo. As referências de produção e as entregas ficam no workspace da equipe. Quando mais de uma pessoa precisar do mesmo histórico criativo, use uma raiz compartilhada acessível nas sessões de quem vai trabalhar nela.
+O repositório é a base versionada das diretrizes, da identidade e do catálogo. As referências de produção e as entregas ficam no workspace da equipe. Quando mais de uma pessoa precisar do mesmo histórico criativo, use uma raiz compartilhada acessível nas sessões de quem vai trabalhar nela.
 
 ## Primeiro uso da equipe
 
 Valide uma referência por formato. Verifique se o arquivo entrou no acervo, se a prévia respeita a proporção do pedido e se no Canva é possível editar um texto, reposicionar o produto e exportar as imagens. Para o carrossel, confira a sequência no Canva e na pasta final.
 
-A instalação pelo Codex foi validada em uma pasta vazia. A validação de ponta a ponta depende do acesso à conta Canva da equipe.
+Confira se a pasta aberta no Codex contém o arquivo `AGENTS.md`. A validação de ponta a ponta depende do acesso à conta Canva da equipe.
 
 ## Versões
 
-A [release v1.2.0](https://github.com/hpure-oss/hidrapure-social-studio/releases/tag/v1.2.0) reúne o manual de onboarding **edição 1.2** em PDF e HTML. Consulte o [histórico de mudanças](CHANGELOG.md) e o [guia de contribuição](CONTRIBUINDO.md) para atualizar a taxonomia, as diretrizes ou o acervo.
+A [release v1.2.1](https://github.com/hpure-oss/hidrapure-social-studio/releases/tag/v1.2.1) reúne o manual de onboarding **edição 1.2.1** em PDF e HTML. Consulte o [histórico de mudanças](CHANGELOG.md) e o [guia de contribuição](CONTRIBUINDO.md) para atualizar a taxonomia, as diretrizes ou o acervo.
 
 [Diretrizes de projeto no Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md) · [Canva no Codex](https://www.canva.com/newsroom/news/deep-research-integration-mcp-server/) · [Canva no navegador](https://www.canva.com/help/technical-requirements/)

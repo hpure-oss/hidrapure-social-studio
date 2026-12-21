@@ -6,6 +6,12 @@
 
 A equipe dá a direção e aprova as prévias. O Codex cataloga a referência, consulta o acervo e a identidade da Hidra Pure, propõe a arte com ImageGen e monta a versão editável após a aprovação. Cada entrega aprovada tem seu link do Canva, as exportações e os assets usados.
 
+## Manual de onboarding
+
+**Edição 1.1** · Guia ilustrado com exemplos de stories, carrosséis e posts estáticos, da referência à montagem no Canva.
+
+[PDF para a equipe](Manual%20Hidra%20Social%20Studio%20v1.1.pdf) · [HTML-fonte para atualizar o manual](manual-hidra-social-studio-v1.1.html)
+
 ## Comece aqui
 
 1. Abra a pasta **Hidra Social Studio** como projeto local no app desktop com Codex. A [diretriz do projeto](AGENTS.md) acompanha a sessão.
